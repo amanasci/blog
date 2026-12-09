@@ -66,7 +66,9 @@ So there was some morphology information in the scores. I found it useful to run
 
 Segmentation gives us a different question to ask about the same sort of image. I used 40 Galaxy Zoo 2 validation cutouts with published galaxy polygons, taking the first 40 matching files recovered from the project’s image archive. Mirage returned a set of masks for each image. To compare a predicted mask $P$ with a reference mask $G$, I used intersection over union. [Mask Galaxy images and annotations](https://github.com/hfarias/mask_galaxy)
 
-$$operatorname{IoU}(P,G)=rac{|Pcap G|}{|Pcup G|}.$$
+$$
+\operatorname{IoU}(P,G) = \frac{|P \cap G|}{|P \cup G|}.
+$$
 
 The numerator counts pixels both masks include. The denominator counts all pixels either mask includes. A mask that covers the galaxy and a large patch of sky can therefore score poorly even if it contains almost every galaxy pixel.
 
